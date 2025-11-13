@@ -1,0 +1,205 @@
+/* ==========================================
+   GENERAL PAGE SETTINGS
+   ========================================== */
+body {
+    margin: 0;
+    padding: 0;
+    background-color: #0a0a0a;  /* deep black background */
+    color: #e0e0e0;             /* light gray text for contrast */
+    font-family: 'Roboto', sans-serif; /* clean body font */
+    line-height: 1.6;
+}
+
+/* Makes sure all links have smooth transitions on hover */
+a {
+    color: #b8b8b8;
+    text-decoration: none;
+    transition: all 0.3s ease;
+}
+
+a:hover {
+    color: #ffffff;              /* brighter when hovered */
+    text-shadow: 0 0 8px #c0c0c0; /* subtle glow effect */
+}
+
+/* ==========================================
+   HEADER + MENU BAR
+   ========================================== */
+header {
+    display: flex;
+    justify-content: flex-start; /* Logo + menu aligned to the left */;
+    align-items: center;
+    padding: 20px 40px;
+    background-color: rgba(15, 15, 15, 0.95); /* slightly transparent black */
+    border-bottom: 1px solid #222;
+    position: fixed;   /* stays on top while scrolling */
+    width: 100%;
+    top: 0;
+    z-index: 1000;
+}
+
+/* Logo / site name */
+.logo {
+    font-family: 'Cinzel Decorative', cursive;
+    font-size: 1.8em;
+    color: #ffffff;
+    letter-spacing: 2px;
+    text-shadow: 0 0 10px #7a7a7a;
+}
+
+/* Add spacing between logo and menu */
+header nav {
+    margin-left: 40px; /* adjust as needed */
+}
+
+/* Main menu layout */
+nav ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    gap: 25px;
+}
+
+/* Menu items */
+nav ul li {
+    position: relative;
+}
+
+/* Dropdown styling (Projects menu) */
+.dropdown-content {
+    display: none;
+    position: absolute;
+    background-color: #111;
+    padding: 10px 0;
+    min-width: 190px;
+    top: 30px;
+    border: 1px solid #333;
+    border-radius: 4px;
+}
+
+/* Items inside dropdown */
+.dropdown-content li {
+    display: block;
+    padding: 5px 15px;
+}
+
+/* Hover effect to show dropdown */
+.dropdown:hover .dropdown-content {
+    display: block;
+}
+
+/* ==========================================
+   HERO SECTION (HOME)
+   ========================================== */
+.hero {
+    height: auto;
+    background: linear-gradient(to bottom, rgba(0, 0, 0, 0.8), #000),
+                url('https://images.unsplash.com/photo-1504384308090-c894fdcc538d?auto=format&fit=crop&w=1400&q=80') no-repeat center center/cover;
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    text-align: center;
+    color: #f0f0f0;
+    padding-top: 120px; /* to avoid being hidden behind fixed header */
+    box-sizing: border-box; /* ensure padding doesn’t add extra height */
+}
+
+.hero-text h1 {
+    font-family: 'Cinzel Decorative', serif;
+    font-size: 2.8em;
+    margin-bottom: 10px;
+    max-width: 900px; /* keeps text from stretching too wide */
+    margin: 0 auto;
+    text-shadow: 0 0 15px #6f6f6f;
+}
+
+.hero-text p {
+    font-size: 1.2em;
+    max-width: 1200px;
+    margin: auto;
+}
+.about-text {
+ display: block;          /* makes it act like a heading */
+  margin-top: 10px;       /* moves it slightly upward */
+  margin-bottom: 10px;     /* keeps a bit of space before the gear list */
+  font-size: 1.1rem;       /* slightly larger emphasis */
+  color: #e5e5e5;          /* a touch brighter to stand out */
+  text-shadow: 0 0 5px #666; /* soft glow for contrast */
+
+}
+
+/* ==========================================
+   CONTENT SECTIONS
+   ========================================== */
+.content {
+    padding: 10px 15%;
+    text-align: center;
+}
+
+.content h2 {
+    font-family: 'Cinzel Decorative', serif;
+    font-size: 2em;
+    color: #ffffff;
+    margin-bottom: 15px;
+    text-shadow: 0 0 6px #7a7a7a;
+}
+
+.content p {
+    color: #c7c7c7;
+}
+
+/* ==========================================
+   BUTTONS (like Patreon link)
+   ========================================== */
+.button {
+    display: inline-block;
+    background-color: #111;
+    color: #eee;
+    padding: 10px 20px;
+    border: 1px solid #555;
+    border-radius: 3px;
+    margin-top: 10px;
+    transition: 0.3s;
+}
+
+.button:hover {
+    background-color: #222;
+    border-color: #999;
+    text-shadow: 0 0 8px #ccc;
+}
+
+/* ==========================================
+   FOOTER
+   ========================================== */
+footer {
+    background-color: #111;
+    color: #888;
+    text-align: center;
+    padding: 20px;
+    border-top: 1px solid #222;
+}
+
+/* ==========================================
+   RESPONSIVE DESIGN
+   ========================================== */
+@media (max-width: 768px) {
+    nav ul {
+        flex-direction: column;
+        background-color: #0f0f0f;
+        position: absolute;
+        top: 60px;
+        right: 0;
+        padding: 15px;
+        border-left: 1px solid #333;
+        display: none;
+    }
+
+    nav ul li {
+        padding: 10px 0;
+    }
+
+    nav.active ul {
+        display: flex;
+    }
+}

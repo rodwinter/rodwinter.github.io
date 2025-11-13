@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- ===============================
+         PAGE TITLE
+         Change this to the project name
+         =============================== -->
+    <title>PROJECT_NAME — PROJECT_GENRE</title>
+
+    <!-- ===============================
+         LINK TO GLOBAL CSS
+         =============================== -->
+    <link rel="stylesheet" href="../assets/css/style.css">
+
+    <!-- ===============================
+         GOOGLE FONTS — GOTHIC + CLEAN MIX
+         =============================== -->
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel+Decorative:wght@700&family=Roboto:wght@300;400&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- ===============================
+         HEADER (NAVIGATION SAME AS INDEX)
+         =============================== -->
+    <header>
+        <div class="logo">Rod Winter</div>
+        <nav>
+            <ul>
+                <li><a href="../index.html">Home</a></li>
+                <li><a href="../index.html#about">About</a></li>
+                <li class="dropdown">
+                    <a href="#">Projects ▾</a>
+                    <ul class="dropdown-content">
+                        <li><a href="wintersoul.html">Wintersoul</a></li>
+                        <li><a href="velvetrust.html">Velvet Rust</a></li>
+                        <li><a href="darkbless.html">Dark Bless</a></li>
+                    </ul>
+                </li>
+                <li><a href="../index.html#merch">Merch</a></li>
+                <li><a href="../index.html#patreon">Patreon</a></li>
+                <li><a href="../index.html#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- ===============================
+         HERO IMAGE SECTION
+         Replace PROJECT_IMAGE_URL with your project header image
+         =============================== -->
+    <section class="hero" style="background: linear-gradient(to bottom, rgba(0,0,0,0.7), #000), url('PROJECT_IMAGE_URL') no-repeat center center/cover;">
+        <div class="hero-text">
+            <!-- Replace PROJECT_NAME with your project name -->
+            <h1>PROJECT_NAME</h1>
+            <!-- Replace PROJECT_GENRE with genre/description -->
+            <p>PROJECT_GENRE — Short tagline or description</p>
+        </div>
+    </section>
+
+    <!-- ===============================
+         MAIN CONTENT SECTION
+         =============================== -->
+    <section class="content">
+        <!-- About the project -->
+        <h2>About the Project</h2>
+        <p>
+            PROJECT_DESCRIPTION
+        </p>
+
+        <!-- Optional aesthetic image -->
+        <img src="PROJECT_IMAGE2_URL" 
+             alt="PROJECT_NAME aesthetic" 
+             style="width: 100%; max-width: 800px; border: 1px solid #333; border-radius: 6px; margin-top: 30px;">
+
+        <!-- ===============================
+             MUSIC LINKS
+             Replace each href="#" with your project URLs
+             =============================== -->
+        <div style="margin-top: 40px;">
+            <h2>Listen Now</h2>
+            <p>Explore PROJECT_NAME across platforms:</p>
+            <ul style="list-style: none; padding: 0;">
+                <li><a href="#" target="_blank" class="button">🎧 Spotify</a></li>
+                <li><a href="#" target="_blank" class="button">▶️ YouTube</a></li>
+                <li><a href="#" target="_blank" class="button">💿 Bandcamp</a></li>
+                <li><a href="#" target="_blank" class="button">🎵 YouTube Music</a></li>
+            </ul>
+        </div>
+    </section>
+
+    <!-- ===============================
+         FOOTER
+         =============================== -->
+    <footer>
+        <p>© 2025 Rod Winter — PROJECT_NAME Project</p>
+    </footer>
+
+    <!-- ===============================
+         LINK TO GLOBAL JAVASCRIPT
+         =============================== -->
+    <script src="../assets/js/main.js"></script>
+</body>
+</html>
